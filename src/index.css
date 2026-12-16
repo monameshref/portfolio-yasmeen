@@ -1,0 +1,22 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base {
+  :root{--background:40 35% 94%;--foreground:80 22% 12%;--card:40 30% 98%;--card-foreground:80 22% 12%;--popover:40 30% 98%;--popover-foreground:80 22% 12%;
+  --primary:30 70% 40%;--primary-foreground:40 40% 96%;--secondary:88 14% 88%;--secondary-foreground:88 22% 20%;--muted:40 18% 88%;--muted-foreground:80 8% 38%;
+  --accent:14 55% 50%;--accent-foreground:40 40% 96%;--destructive:0 70% 50%;--destructive-foreground:0 0% 98%;--border:40 15% 80%;--input:40 15% 80%;--ring:30 70% 40%;
+  --sage:88 14% 38%;--sage-light:88 16% 82%;--terracotta:14 55% 50%;--terracotta-light:14 60% 86%;--cream:40 40% 94%;
+  --primary-ink:30 75% 28%;--sage-ink:88 22% 22%;--terracotta-ink:14 60% 34%;--warm-brown:25 35% 28%;--amber:35 90% 55%;--amber-glow:38 95% 66%;--radius:1rem;
+  --font-display:'Fraunces',serif;--font-body:'Outfit',sans-serif;--font-big:'Anton',sans-serif}
+  .dark{--background:80 18% 7%;--foreground:40 30% 92%;--card:82 16% 11%;--card-foreground:40 30% 92%;--popover:82 16% 11%;--popover-foreground:40 30% 92%;
+  --primary:36 55% 68%;--primary-foreground:80 20% 8%;--secondary:85 14% 16%;--secondary-foreground:40 30% 90%;--muted:82 12% 15%;--muted-foreground:60 8% 64%;
+  --accent:14 52% 56%;--accent-foreground:40 40% 96%;--border:85 12% 20%;--input:85 12% 20%;--ring:36 55% 68%;
+  --sage:88 14% 30%;--sage-light:88 14% 22%;--terracotta-light:14 40% 22%;--cream:40 35% 90%;--primary-ink:36 60% 78%;--sage-ink:88 18% 72%;--terracotta-ink:14 60% 72%;--warm-brown:25 30% 62%}
+  *{@apply border-border}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{@apply bg-background text-foreground font-body antialiased overflow-x-hidden;transition:background .5s,color .5s;padding-top:env(safe-area-inset-top)}
+  h1,h2,h3{font-family:var(--font-display)}
+  :focus-visible{outline:2px solid hsl(var(--primary));outline-offset:3px}
+}
+
+html[data-pal="1"],html[data-pal="1"].dark{--primary:150 40% 62%;--accent:160 45% 45%;--terracotta:150 35% 40%;--amber:150 60% 55%;--amber-glow:150 70% 65%;--ring:150 40% 62%}
+html[data-pal="2"],html[data-pal="2"].dark{--primary:340 70% 72%;--accent:340 60% 55%;--terracotta:340 55% 48%;--amber:330 80% 65%;--amber-glow:335 90% 72%;--ring:340 70% 72%}
+html[data-pal="3"],html[data-pal="3"].dark{--primary:200 80% 65%;--accent:205 75% 50%;--terracotta:210 60% 48%;--amber:195 90% 60%;--amber-glow:195 95% 68%;--ring:200 80% 65%}

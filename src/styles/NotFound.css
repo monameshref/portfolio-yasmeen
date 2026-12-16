@@ -1,0 +1,1 @@
+.nf{min-height:80vh;display:grid;place-items:center;text-align:center}.nf h1{font-size:clamp(90px,24vw,260px);line-height:1;font-style:italic;color:hsl(var(--terracotta))}
